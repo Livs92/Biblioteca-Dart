@@ -1,0 +1,23 @@
+# Copyright 2013 The Flutter Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+name: dart_biblioteca_livia
+description: Biblioteca virtual em Dart (cadastro, remoção e listagem de livros).
+homepage: https://flutter.dev
+repository: https://github.com/flutter/engine/tree/main/lib/gpu
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  lints: ^3.0.0
+  test: ^1.25.0
+
+  # To update these, use "flutter update-packages --force-upgrade".
+  #
+  # For detailed instructions, refer to:
+  # https://github.com/flutter/flutter/blob/main/docs/infra/Updating-dependencies-in-Flutter.md
+  vector_math: ^2.1.4
+  sky_engine:
+    sdk: flutter
